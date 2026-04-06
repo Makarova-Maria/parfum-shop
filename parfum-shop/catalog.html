@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог - Мир Ароматов</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <!-- МЕНЮ -->
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Каталог парфюмерии</h1>
+
+    <!-- ФИЛЬТР ПО ТИПУ -->
+    <div style="text-align: center; margin: 30px 0;">
+        <label for="filter" style="color: rgb(255, 192, 203);">Фильтр по типу:</label>
+        <select id="filter" style="padding: 8px 15px; border-radius: 25px; background-color: rgb(30,30,30); color: rgb(255,192,203); border: 1px solid rgb(255,105,180);">
+            <option value="all">Все</option>
+            <option value="женский">Женский</option>
+            <option value="унисекс">Унисекс</option>
+        </select>
+    </div>
+
+    <!-- КОНТЕЙНЕР С ТОВАРАМИ -->
+    <div class="catalog-container" id="catalog-container"></div>
+
+    <!-- КОРЗИНА -->
+    <hr>
+    <h2 style="color: rgb(255,192,203);">🛒 Корзина</h2>
+    <div id="cart-items" style="min-height: 100px;"></div>
+    <p id="cart-total" style="font-size: 20px; font-weight: bold; color: rgb(255,192,203);">Итого: 0 ₽</p>
+    <button id="clear-cart-btn" style="background-color: rgb(255,105,180); color: black; border: none; padding: 10px 20px; border-radius: 25px; cursor: pointer; margin-right: 10px;">🗑️ Очистить корзину</button>
+    <button id="checkout-btn" style="background-color: rgb(255,105,180); color: black; border: none; padding: 10px 20px; border-radius: 25px; cursor: pointer;">💳 Оплатить</button>
+
+    <hr>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <p>&copy; 2026 Все права защищены. Магазин парфюмерии "Мир Ароматов"</p>
+    </footer>
+
+    <!-- ПОДКЛЮЧАЕМ JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>

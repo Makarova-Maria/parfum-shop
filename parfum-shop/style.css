@@ -1,0 +1,285 @@
+/* ===== ОБЩИЕ СТИЛИ ===== */
+
+body {
+    background-color: rgb(0, 0, 0);        /* ЧЕРНЫЙ ФОН */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 20px auto;
+    max-width: 1200px;
+    color: rgb(255, 200, 220);              /* Основной розовый текст */
+}
+
+/* ===== СТИЛИ ДЛЯ МЕНЮ ===== */
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px 0;
+    text-align: center;
+}
+
+li {
+    display: inline;
+    margin: 0 15px;
+}
+
+/* Ссылки меню — ярко-розовый */
+a {
+    color: rgb(255, 105, 180);              /* Hot pink */
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 5px 15px;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px rgba(255, 105, 180, 0.5); /* Легкое свечение */
+}
+
+a:hover {
+    color: rgb(255, 255, 255);               /* Белый при наведении */
+    background-color: rgb(255, 105, 180);     /* Розовый фон */
+    border-radius: 25px;
+    text-shadow: none;
+}
+
+/* ===== СТИЛИ ДЛЯ ЗАГОЛОВКОВ ===== */
+
+h1 {
+    color: rgb(255, 182, 193);               /* Light pink */
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255, 182, 193, 0.7);
+}
+
+h2 {
+    color: rgb(255, 192, 203);                /* Pink */
+    font-size: 24px;
+    font-weight: 400;
+    background-color: rgba(255, 105, 180, 0.1); /* Полупрозрачный розовый фон */
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-top: 30px;
+    border-left: 5px solid rgb(255, 105, 180);
+    text-shadow: 0 0 3px rgba(255, 105, 180, 0.5);
+}
+
+h3 {
+    color: rgb(255, 218, 224);                /* Очень светлый розовый */
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+/* ===== СТИЛИ ДЛЯ КАТАЛОГА ===== */
+
+.catalog-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.product-card {
+    width: 280px;
+    background-color: rgba(30, 30, 30, 0.9);  /* Темно-серый, почти черный */
+    border: 1px solid rgb(255, 105, 180);      /* Розовая рамка */
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3); /* Розовое свечение */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.6);
+    border-color: rgb(255, 255, 255);
+}
+
+.product-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px solid rgb(255, 182, 193);
+}
+
+.product-card p {
+    color: rgb(255, 200, 220);                 /* Светло-розовый */
+    font-style: normal;
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.product-card strong {
+    color: rgb(255, 105, 180);                 /* Hot pink для жирного текста */
+}
+
+.product-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: rgb(255, 105, 180);
+    color: rgb(0, 0, 0);                       /* Черный текст на розовом */
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: none;
+}
+
+.product-card a:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+/* ===== СТИЛИ ДЛЯ СТРАНИЦ ТОВАРОВ ===== */
+
+.product-image {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.product-image img {
+    border: 3px solid rgb(255, 105, 180);
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(255, 105, 180, 0.5);
+    transition: transform 0.3s;
+}
+
+.product-image img:hover {
+    transform: scale(1.02);
+    border-color: rgb(255, 255, 255);
+}
+
+/* Текст описания */
+p {
+    color: rgb(255, 174, 185);                 /* Нежно-розовый */
+    font-size: 16px;
+    font-style: normal;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+/* Краткое описание (курсив) */
+p:first-of-type {
+    color: rgb(255, 140, 160);                 /* Чуть ярче */
+    font-style: italic;
+}
+
+/* Подробное описание */
+p.description {
+    color: rgb(255, 218, 224);                  /* Очень светлый розовый */
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+    background-color: rgba(255, 105, 180, 0.1);  /* Полупрозрачный розовый фон */
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgb(255, 105, 180);
+}
+
+/* ===== СТИЛИ ДЛЯ СПИСКА ХАРАКТЕРИСТИК ===== */
+
+.features {
+    list-style-type: none;
+    padding: 0;
+}
+
+.features li {
+    display: block;
+    margin: 15px 0;
+    padding: 15px 25px;
+    background-color: rgba(40, 40, 40, 0.8);    /* Темный фон */
+    border-left: 8px solid;                      /* Градиент для рамки */
+    border-image: linear-gradient(to bottom, rgb(255, 105, 180), rgb(255, 192, 203));
+    border-image-slice: 1;
+    border-radius: 0 15px 15px 0;
+    font-size: 18px;
+    color: rgb(255, 200, 220);
+    box-shadow: 0 2px 8px rgba(255, 105, 180, 0.2);
+    transition: transform 0.2s;
+}
+
+.features li:hover {
+    transform: translateX(5px);
+    background-color: rgba(60, 60, 60, 0.9);
+    box-shadow: 0 2px 12px rgba(255, 105, 180, 0.4);
+}
+
+/* Чередование оттенков для пунктов списка */
+.features li:nth-child(1) { color: rgb(255, 182, 193); }  /* Light pink */
+.features li:nth-child(2) { color: rgb(255, 192, 203); }  /* Pink */
+.features li:nth-child(3) { color: rgb(255, 105, 180); }  /* Hot pink */
+.features li:nth-child(4) { color: rgb(255, 140, 160); }  /* Светло-розовый */
+.features li:nth-child(5) { color: rgb(255, 218, 224); }  /* Очень светлый */
+
+/* ===== ПОДВАЛ ===== */
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 25px;
+    background-color: rgba(20, 20, 20, 0.9);
+    border-radius: 15px;
+    color: rgb(255, 200, 220);
+    border-top: 2px solid rgb(255, 105, 180);
+}
+
+footer p {
+    color: rgb(255, 182, 193);
+    font-style: normal;
+}
+
+/* ===== ДОПОЛНИТЕЛЬНЫЕ ЭЛЕМЕНТЫ ===== */
+
+hr {
+    border: 1px solid rgb(255, 105, 180);
+    box-shadow: 0 0 8px rgb(255, 105, 180);
+    margin: 30px 0;
+}
+
+/* Стили для ссылки на главную/каталог вверху страниц */
+ul li a {
+    color: rgb(255, 105, 180);
+    font-size: 18px;
+}
+
+/* Стили для названия бренда в карточках */
+.product-card p strong {
+    color: rgb(255, 140, 160);
+}
+/* ===== СТИЛИ ДЛЯ КНОПОК КАТАЛОГА ===== */
+.add-to-cart-btn {
+    background-color: rgb(255, 105, 180);
+    color: black;
+    border: none;
+    padding: 8px 15px;
+    margin-top: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.02);
+}
+
+/* ===== СТИЛИ ДЛЯ ФИЛЬТРА ===== */
+#filter {
+    background-color: rgb(30, 30, 30);
+    color: rgb(255, 192, 203);
+    border: 1px solid rgb(255, 105, 180);
+    border-radius: 25px;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+#filter:hover {
+    background-color: rgb(50, 50, 50);
+}
