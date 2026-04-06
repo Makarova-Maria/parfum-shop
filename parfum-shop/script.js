@@ -6,6 +6,7 @@ const products = [
 ];
 
 // ==================== КОРЗИНА ====================
+let cart = [];
 // Загрузка корзины из LocalStorage при старте
 function loadCartFromStorage() {
     const savedCart = localStorage.getItem("perfume_cart");
@@ -18,7 +19,7 @@ function loadCartFromStorage() {
 function saveCartToStorage() {
     localStorage.setItem("perfume_cart", JSON.stringify(cart));
 }
-let cart = [];
+
 
 // Функция для отображения товаров в каталоге (с фильтром)
 const displayProducts = (filterType = 'all') => {
